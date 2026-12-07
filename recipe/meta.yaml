@@ -1,5 +1,5 @@
 {% set name = "cuda-nvdisasm" %}
-{% set version = "13.5.37" %}
+{% set version = "13.5.76" %}
 {% set cuda_version = "13.5" %}
 {% set platform = "linux-x86_64" %}  # [linux64]
 {% set platform = "linux-ppc64le" %}  # [ppc64le]
@@ -8,10 +8,10 @@
 {% set platform = "windows-arm64" %}  # [win and arm64]
 {% set extension = "tar.xz" %}  # [not win]
 {% set extension = "zip" %}  # [win]
-{% set sha256 = "6af64b980dcd571657350949f0843e7f851b32e7294e1c3f1acc294ad327ee6e" %}  # [linux64]
-{% set sha256 = "db2e69a677a0008932c3d59109b47534cb69076a980d388474bd2ef2906369cf" %}  # [aarch64]
-{% set sha256 = "8cc7edd8219882d46eabbd6a686fdf7487fbb9faab4b79398051699ff88fa137" %}  # [win64]
-{% set sha256 = "e0a77929a083702ddadcbff781914614fb33928f62161d17a17f1375b2d4518c" %}  # [win and arm64]
+{% set sha256 = "109cec9ca8341cccfab4c02310bcc5dd715a7f397dd37ab8c90bbef01f01231b" %}  # [linux64]
+{% set sha256 = "6c080df93455076dce3394b80db27082519d7c53e8cd6c524795fb5dba83db7e" %}  # [aarch64]
+{% set sha256 = "2f9f13a7aaf49fd25ad6e803adce34d7adb1a938f7518b73e97d01e231f617ea" %}  # [win64]
+{% set sha256 = "66c35d820163e436e42405f0dc62163815bc0ba992caa09897fbca93bfb7ae4a" %}  # [win and arm64]
 
 package:
   name: {{ name|lower }}
